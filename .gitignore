@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/jars/
+
+# Flink / données locales (les données vivent dans Kafka et Garage, pas dans git)
+checkpoints/
+*.jar
+*.parquet
+
+# Rendu
+*.zip

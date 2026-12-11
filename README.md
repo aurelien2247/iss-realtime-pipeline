@@ -1,0 +1,52 @@
+# Analyse en temps réel de la télémétrie de la Station Spatiale Internationale
+
+**Pipeline de streaming Kafka et Apache Flink, data lake S3 et dashboard temps réel**
+
+Projet réalisé dans le cadre de l'ue *Big Data* (IMT Atlantique, 3A), réalisé en groupe par :
+
+<p align="center">
+  <a href="https://github.com/Zaphhhhh" title="Noé Charles"><img src="https://github.com/Zaphhhhh.png?size=180" width="90" alt="Noé Charles"></a>
+  <a href="https://github.com/aurelien2247" title="Aurélien Moignet"><img src="https://github.com/aurelien2247.png?size=180" width="90" alt="Aurélien Moignet"></a>
+  <!-- Ajouter les membres du groupe sur le même modèle, séparés par :
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  -->
+  <a href="https://github.com/yohann69" title="Yohann Chavanel"><img src="https://github.com/yohann69.png?size=180" width="90" alt="Yohann Chavanel"></a>
+  <a href="https://github.com/nathanmariedev" title="Nathan Marie"><img src="https://github.com/nathanmariedev.png?size=180" width="90" alt="Nathan Marie"></a>
+  <a href="https://github.com/MathildeBurgevin" title="Mathilde Burgevin"><img src="https://github.com/MathildeBurgevin.png?size=180" width="90" alt="Mathilde Burgevin"></a>
+
+</p>
+
+<p align="center">
+  <a href="https://github.com/aurelien2247/iss-realtime-pipeline"><img src="https://img.shields.io/badge/Code_et_données-GitHub-181717?logo=github&logoColor=white&style=for-the-badge" alt="Repo GitHub du projet"></a>
+  <a href="https://lightstreamer.com/customer-story/how-nasa-is-using-lightstreamer/"><img src="https://img.shields.io/badge/API-NASA_ISS_Live-0B3D91?logo=nasa&logoColor=white&style=for-the-badge" alt="API NASA ISS Live"></a>
+  <a href="https://lightstreamer.com"><img src="https://img.shields.io/badge/Flux-Lightstreamer-F7941D?style=for-the-badge" alt="Lightstreamer"></a>
+</p>
+
+Le projet collecte en continu la télémétrie publique de l'ISS (position, attitude, panneaux solaires, environnement cabine, réservoirs…) diffusée en push par Lightstreamer, l'envoie dans Kafka, puis la traite avec Flink en batch et en streaming. Les données sont stockées dans un data lake S3 (Garage) en Parquet, et les résultats du streaming alimentent un dashboard temps réel.
+
+- `docker-compose.yml` : la stack complète (Kafka, Flink, Garage, Jupyter, collecteur, dashboard)
+- `producer/` : le collecteur qui s'abonne au flux ISS et envoie chaque mesure dans Kafka
+- `notebooks/` : les requêtes Flink (batch, streaming, SQL, Table API), avec les besoins en commentaire
+- `dashboard/` : le dashboard temps réel
+- `data/telemetry_dictionary.csv` : la description des capteurs ISS (identifiant, catégorie, unité)
+
+## Lancer le projet
+
+```bash
+git clone https://github.com/aurelien2247/iss-realtime-pipeline.git
+cd iss-realtime-pipeline
+docker compose up -d
+```
+
+Le collecteur démarre tout seul et remplit Kafka. Ensuite :
+
+- Jupyter : http://localhost:8888, ouvrir les notebooks dans l'ordre
+- Flink : http://localhost:8081
+- Kafka UI : http://localhost:8082
+- Garage UI : http://localhost:8080
+- Dashboard : http://localhost:8501
+
+Pour tout arrêter :
+
+```bash
+docker compose down
+```
