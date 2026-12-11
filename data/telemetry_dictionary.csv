@@ -1,0 +1,338 @@
+pui,category,description,unit
+AIRLOCK000001,EVA,"Supplies power through the Umbilical Interface Assembly (UIA) to the spacesuits (EMU 1), Voltage",CNT
+AIRLOCK000002,EVA,"Supplies power through the Umbilical Interface Assembly (UIA) to the spacesuits (EMU 1), Current",CNT
+AIRLOCK000003,EVA,"Supplies power through the Umbilical Interface Assembly (UIA) to the spacesuits (EMU 2), Voltage",CNT
+AIRLOCK000004,EVA,"Supplies power through the Umbilical Interface Assembly (UIA) to the spacesuits (EMU 2), Current",CNT
+AIRLOCK000005,EVA,"In-flight Refill Unit (IRU), Voltage",CNT
+AIRLOCK000006,EVA,"In-flight Refill Unit (IRU), Current",CNT
+AIRLOCK000007,EVA,"Supplies power to the spacesuits (EVA Mobility Unit, EMU 1), Voltage",CNT
+AIRLOCK000008,EVA,"Supplies power to the spacesuits (EVA Mobility Unit, EMU 1), Current",CNT
+AIRLOCK000009,EVA,"Supplies power to the spacesuits (EVA Mobility Unit, EMU 2), Voltage",CNT
+AIRLOCK000010,EVA,"Supplies power to the spacesuits (EVA Mobility Unit, EMU 2), Current",CNT
+AIRLOCK000011,EVA,Battery Charger Assembly (BCA) 1 Voltage,CNT
+AIRLOCK000012,EVA,Battery Charger Assembly (BCA) 1 Current,CNT
+AIRLOCK000013,EVA,Battery Charger Assembly (BCA) 2 Voltage,CNT
+AIRLOCK000014,EVA,Battery Charger Assembly (BCA) 2 Current,CNT
+AIRLOCK000015,EVA,Battery Charger Assembly (BCA) 3 Voltage,CNT
+AIRLOCK000016,EVA,Battery Charger Assembly (BCA) 3 Current,CNT
+AIRLOCK000017,EVA,Battery Charger Assembly (BCA) 4 Voltage,CNT
+AIRLOCK000018,EVA,Battery Charger Assembly (BCA) 4 Current,CNT
+AIRLOCK000019,EVA,Battery Charger Assembly (BCA) 1 Status,
+AIRLOCK000020,EVA,Battery Charger Assembly (BCA) 2 Status,
+AIRLOCK000021,EVA,Battery Charger Assembly (BCA) 3 Status,
+AIRLOCK000022,EVA,Battery Charger Assembly (BCA) 4 Status,
+AIRLOCK000023,EVA,Battery Charger Assembly (BCA) 1 Channel 1 Status,
+AIRLOCK000024,EVA,Battery Charger Assembly (BCA) 1 Channel 2 Status,
+AIRLOCK000025,EVA,Battery Charger Assembly (BCA) 1 Channel 3 Status,
+AIRLOCK000026,EVA,Battery Charger Assembly (BCA) 1 Channel 4 Status,
+AIRLOCK000027,EVA,Battery Charger Assembly (BCA) 1 Channel 5 Status,
+AIRLOCK000028,EVA,Battery Charger Assembly (BCA) 1 Channel 6 Status,
+AIRLOCK000029,EVA,Battery Charger Assembly (BCA) 2 Channel 1 Status,
+AIRLOCK000030,EVA,Battery Charger Assembly (BCA) 2 Channel 2 Status,
+AIRLOCK000031,EVA,Battery Charger Assembly (BCA) 2 Channel 3 Status,
+AIRLOCK000032,EVA,Battery Charger Assembly (BCA) 2 Channel 4 Status,
+AIRLOCK000033,EVA,Battery Charger Assembly (BCA) 2 Channel 5 Status,
+AIRLOCK000034,EVA,Battery Charger Assembly (BCA) 2 Channel 6 Status,
+AIRLOCK000035,EVA,Battery Charger Assembly (BCA) 3 Channel 1 Status,
+AIRLOCK000036,EVA,Battery Charger Assembly (BCA) 3 Channel 2 Status,
+AIRLOCK000037,EVA,Battery Charger Assembly (BCA) 3 Channel 3 Status,
+AIRLOCK000038,EVA,Battery Charger Assembly (BCA) 3 Channel 4 Status,
+AIRLOCK000039,EVA,Battery Charger Assembly (BCA) 3 Channel 5 Status,
+AIRLOCK000040,EVA,Battery Charger Assembly (BCA) 3 Channel 6 Status,
+AIRLOCK000041,EVA,Battery Charger Assembly (BCA) 4 Channel 1 Status,
+AIRLOCK000042,EVA,Battery Charger Assembly (BCA) 4 Channel 2 Status,
+AIRLOCK000043,EVA,Battery Charger Assembly (BCA) 4 Channel 3 Status,
+AIRLOCK000044,EVA,Battery Charger Assembly (BCA) 4 Channel 4 Status,
+AIRLOCK000045,EVA,Battery Charger Assembly (BCA) 4 Channel 5 Status,
+AIRLOCK000046,EVA,Battery Charger Assembly (BCA) 4 Channel 6 Status,
+AIRLOCK000047,EVA,"Pumps atmosphere from Airlock into Node one during depress, voltage status.",
+AIRLOCK000048,EVA,"Pumps atmosphere from Airlock into Node one during depress, switch status.",
+AIRLOCK000049,ETHOS,Crewlock Pressure,CNT
+AIRLOCK000050,ETHOS,Hi P O2 Supply valve position,
+AIRLOCK000051,ETHOS,Lo P O2 Supply Valve position,
+AIRLOCK000052,ETHOS,N2 Supply Valve position,
+AIRLOCK000053,ETHOS,Airlock Air Conditioner State,
+AIRLOCK000054,ETHOS,Airlock Pressure,PSI
+AIRLOCK000055,ETHOS,Airlock Hi P O2 Tank Pressure,CNT
+AIRLOCK000056,ETHOS,Airlock Lo P O2 Tank Pressure,CNT
+AIRLOCK000057,ETHOS,Airlock N2 Tank Pressure,CNT
+AIRLOCK000058,CDH,Airlock Multiplexer/Demultiplexer (MDM) on-off status,
+NODE1000001,CDH,Node 1 Multiplexer/Demultiplexer (MDM) 1 on-off status,
+NODE1000002,CDH,Node 1 Multiplexer/Demultiplexer (MDM) 2 on-off status,
+NODE2000001,ETHOS,"Coolant water quantity (Node 2), MT",CNT
+NODE2000002,ETHOS,"Coolant water quantity (Node 2), LT",CNT
+NODE2000003,ETHOS,Node 2 Air Conditioner State,
+NODE2000004,CDH,Node 2 Multiplexer/Demultiplexer (MDM) 2 on-off status,
+NODE2000005,CDH,Node 2 Multiplexer/Demultiplexer (MDM) 1 on-off status,
+NODE2000006,ETHOS,Air Cooling Fluid Temp (Node 2),CNT
+NODE2000007,ETHOS,Avionics Cooling Fluid Temp (Node 2),CNT
+NODE3000001,ETHOS,Node 3 ppO2,PSIA
+NODE3000002,ETHOS,Node 3 ppN2,PSIA
+NODE3000003,ETHOS,Node 3 ppCO2,PSIA
+NODE3000004,ETHOS,Urine Processor State,
+NODE3000005,ETHOS,Urine Tank Qty,PCT
+NODE3000006,ETHOS,Water Processor State,
+NODE3000007,ETHOS,Water Processor Step,
+NODE3000008,ETHOS,Waste Water Tank Qty,PCT
+NODE3000009,ETHOS,Clean Water Tank Qty,PCT
+NODE3000010,ETHOS,Oxygen Generator State,
+NODE3000011,ETHOS,O2 Production rate,LBM/D
+NODE3000012,ETHOS,Avionics Cooling Fluid Temp (Node 3),CNT
+NODE3000013,ETHOS,Air Cooling Fluid Temp (Node 3),CNT
+NODE3000014,CDH,Hub Control Zone (HCZ) Multiplexer/Demultiplexer 2 (MDM) on-off status,
+NODE3000015,CDH,Node 3 Multiplexer/Demultiplexer (MDM) 2 on-off status,
+NODE3000016,CDH,Hub Control Zone (HCZ) Multiplexer/Demultiplexer 1 (MDM) on-off status,
+NODE3000017,ETHOS,Coolant water quantity (Node 3),CNT
+NODE3000018,ETHOS,Node 3 Air Conditioner State,
+NODE3000019,ETHOS,Coolant water quantity (Node 3),CNT
+NODE3000020,CDH,Node 3 Multiplexer/Demultiplexer (MDM) 1 on-off status,
+P1000001,SPARTAN,Loop B Pump Flowrate (kg/hr),CNT
+P1000002,SPARTAN,Loop B PM Out Press (kPa),CNT
+P1000003,SPARTAN,Loop B PM Out Temp (deg C),CNT
+P1000004,CATO,S-Band Radio Frequency Group (RFG 2) Azimuth Gimbal Position,DEG
+P1000005,CATO,S-Band Radio Frequency Group (RFG 2) Elevation Gimbal Position,DEG
+P1000006,CDH,P1 Truss Multiplexer/Demultiplexer (MDM) 1 on-off status,
+P1000007,CATO,"S-Band Radio Frequency Group (RFG 2), on-off status",
+P1000008,CDH,Port Thermal Radiator (STR) Multiplexer/Demultiplexer (MDM) on-off status,
+P1000009,CDH,P1 Truss Multiplexer/Demultiplexer (MDM) 2 on-off status,
+P3000001,CDH,P3 Truss Multiplexer/Demultiplexer (MDM) 1 on-off status,
+P3000002,CDH,P3 Truss Multiplexer/Demultiplexer (MDM) 2 on-off status,
+P4000001,SPARTAN,Photovolatic Control Unit (PVCU) - Solar Array - 2A - Drive Voltage,CNT
+P4000002,SPARTAN,Photovolatic Control Unit (PVCU) - Solar Array - 2A - Drive Current,CNT
+P4000003,CDH,Photovolatic Control Unit (PVCU) - Solar Array - 2A Multiplexer/Demultiplexer (MDM) 120 Volt On-Off Status,
+P4000004,SPARTAN,Photovolatic Control Unit (PVCU) - Solar Array - 4A - Drive Voltage,CNT
+P4000005,SPARTAN,Photovolatic Control Unit (PVCU) - Solar Array - 4A - Drive Current,CNT
+P4000006,CDH,Photovolatic Control Unit (PVCU) - Solar Array - 4A Multiplexer/Demultiplexer (MDM) 120 Volt On-Off Status,
+P4000007,SPARTAN,Photovolatic Control Unit (PVCU) - Solar Array - 2A - Beta Gimble Assembly (BGA) Position (degrees),DEG
+P4000008,SPARTAN,Photovolatic Control Unit (PVCU) - Solar Array - 4A - Beta Gimble Assembly (BGA) Position (degrees),DEG
+P6000001,SPARTAN,Photovolatic Control Unit (PVCU) - Solar Array - 4B - Drive Voltage,CNT
+P6000002,SPARTAN,Photovolatic Control Unit (PVCU) - Solar Array - 4B - Drive Current,CNT
+P6000003,CDH,Photovolatic Control Unit (PVCU) - Solar Array - 4B Multiplexer/Demultiplexer (MDM) 120 Volt On-Off Status,
+P6000004,SPARTAN,Photovolatic Control Unit (PVCU) - Solar Array - 2B - Drive Voltage,CNT
+P6000005,SPARTAN,Photovolatic Control Unit (PVCU) - Solar Array - 2B - Drive Current,CNT
+P6000006,CDH,Photovolatic Control Unit (PVCU) - Solar Array - 2B Multiplexer/Demultiplexer (MDM) 120 Volt On-Off Status,
+P6000007,SPARTAN,Photovolatic Control Unit (PVCU) - Solar Array - 4B - Beta Gimble Assembly (BGA) Position (degrees),DEG
+P6000008,SPARTAN,Photovolatic Control Unit (PVCU) - Solar Array - 2B - Beta Gimble Assembly (BGA) Position (degrees),DEG
+RUSSEG000001,VVO,Russian Segment Station Mode - Service Module (SM),
+RUSSEG000002,VVO,First Kurs Equipment Kit Operating,
+RUSSEG000003,VVO,Second Kurs Equipment Kit Operating,
+RUSSEG000004,VVO,"Service Module Kurs P1, P2 Failure - Russian Segment",
+RUSSEG000005,VVO,Distance from Service Module (SM) Kurs (Range),M
+RUSSEG000006,VVO,Rate from Service Module (SM) Kurs (Range Rate),M/S
+RUSSEG000007,VVO,Service Module (SM) Kurs-P Test Mode - Russian Segment,
+RUSSEG000008,VVO,"Service Module (SM) Kurs-P ""Capture"" Signal Availability",
+RUSSEG000009,VVO,Service Module (SM) Kurs-P Target Acquisition Signal - Russian Segment,
+RUSSEG000010,VVO,Service Module (SM) Kurs-P Functional Mode Signal - Russian Segment,
+RUSSEG000011,VVO,Service Module (SM) Kurs-P Standby Mode - Russian Segment,
+RUSSEG000012,VVO,Service Module Docking Flag,
+RUSSEG000013,VVO,Service Module (SM) Forward Docking Port Engaged,
+RUSSEG000014,VVO,Service Module (SM) Aft Docking Port Engaged,
+RUSSEG000015,VVO,Service Module (SM) Nadir (Down-looking) Docking Port Engaged - Along Y-Axis,
+RUSSEG000016,VVO,Functional Cargo Block (FGB) Nadir (Down-looking) Docking Port Engaged - Along Y-Axis,
+RUSSEG000017,VVO,Service Module (SM) Nadir (Down-looking) Universal Docking Module (UDM) Docking Port Engaged - Along Y-Axis,
+RUSSEG000018,VVO,Mini Research Module (MRM) 1 Docking Port Engaged - Russian Segment,
+RUSSEG000019,VVO,Mini Research Module (MRM) 2 Docking Port Engaged - Russian Segment,
+RUSSEG000020,VVO,Service Module - Docked Vehicle Hooks Closed - Russian Segment,
+RUSSEG000021,VVO,"Service Module - Russian Guidance, Navigation, and Control - Active Attitude Mode - Russian Segment",
+RUSSEG000022,VVO,"Service Module - Russian Guidance, Navigation, and Control - Motion Control - Russian Segment",
+RUSSEG000023,VVO,"Service Module - Russian Guidance, Navigation, and Control - Prepared to Free Drift Mode Transition - Russian Segment",
+RUSSEG000024,VVO,"Service Module - Russian Guidance, Navigation, and Control - Thruster Operation Mode Terminated - Russian Segment",
+RUSSEG000025,ADCO/VVO,"Service Module - Russian Guidance, Navigation, and Control - Current Dynamic Mode - Russian Segment",
+S0000001,SPARTAN/VVO,Starboard Thermal Radiator Rotating Joint (TRRJ) Position (degrees),DEG
+S0000002,SPARTAN/VVO,Port Thermal Radiator Rotating Joint (TRRJ) Position (degrees),DEG
+S0000003,SPARTAN/VVO,Solar Alpha Rotary Joint (SARJ) Starboard Joint Angle Position (degrees),DEG
+S0000004,SPARTAN/VVO,Solar Alpha Rotary Joint (SARJ) Port Joint Angle Position (degrees),DEG
+S0000005,VVO,Solar Alpha Rotary Joint (SARJ) Port Joint Angle Commanded Position (degrees),DEG
+S0000006,VVO,External Thermal Control System (ETCS) - Thermal Radiator Rotating Joint (TRRJ) - Loop B - Software mode,
+S0000007,VVO,External Thermal Control System (ETCS) - Thermal Radiator Rotating Joint (TRRJ) - Loop A - Software mode,
+S0000008,VVO,External Primary Solar Alpha Rotary Joint (SARJ) Port Mode,
+S0000009,VVO,External Primary Solar Alpha Rotary Joint (SARJ) Starboard Mode,
+S0000010,CDH,External Control Zone Multiplexer/Demultiplexer (MDM) 1 on-off status,
+S0000011,CDH,S0 Truss Multiplexer/Demultiplexer (MDM) 1 on-off status,
+S0000012,CDH,External Control Zone Multiplexer/Demultiplexer (MDM) 2 on-off status,
+S0000013,CDH,S0 Truss Multiplexer/Demultiplexer (MDM) 2 on-off status,
+S1000001,SPARTAN,Loop A Pump Flowrate (kg/hr),CNT
+S1000002,SPARTAN,Loop A PM Out Press (kPa),CNT
+S1000003,SPARTAN,Loop A PM Out Temp (deg C),CNT
+S1000004,CATO,S-Band Radio Frequency Group (RFG 1) Azimuth Gimbal Position,DEG
+S1000005,CATO/VVO,S-Band Radio Frequency Group (RFG 1) Elevation Gimbal Position,DEG
+S1000006,CDH,Starboard Thermal Radiator (STR) Multiplexer/Demultiplexer (MDM) on-off status,
+S1000007,CDH,S1 Truss Multiplexer/Demultiplexer (MDM) 1 on-off status,
+S1000008,CDH,S1 Truss Multiplexer/Demultiplexer (MDM) 2 on-off status,
+S1000009,CATO,"S-Band Radio Frequency Group (RFG 1), on-off status",
+S3000001,CDH,S3 Truss Multiplexer/Demultiplexer (MDM) 1 on-off status,
+S3000002,CDH,S3 Truss Multiplexer/Demultiplexer (MDM) 2 on-off status,
+S4000001,SPARTAN,Photovolatic Control Unit (PVCU) - Solar Array - 1A - Drive Voltage,CNT
+S4000002,SPARTAN,Photovolatic Control Unit (PVCU) - Solar Array - 1A - Drive Current,CNT
+S4000003,CDH,Photovolatic Control Unit (PVCU) - Solar Array - 1A Multiplexer/Demultiplexer (MDM) 120 Volt On-Off Status,
+S4000004,SPARTAN,Photovolatic Control Unit (PVCU) - Solar Array - 3B - Drive Voltage,CNT
+S4000005,SPARTAN,Photovolatic Control Unit (PVCU) - Solar Array - 3B - Drive Current,CNT
+S4000006,CDH,Photovolatic Control Unit (PVCU) - Solar Array - 3A Multiplexer/Demultiplexer (MDM) 120 Volt On-Off Status,
+S4000007,SPARTAN,Photovolatic Control Unit (PVCU) - Solar Array - 1A - Beta Gimble Assembly (BGA) Position (degrees),DEG
+S4000008,SPARTAN,Photovolatic Control Unit (PVCU) - Solar Array - 3A - Beta Gimble Assembly (BGA) Position (degrees),DEG
+S6000001,SPARTAN,Photovolatic Control Unit (PVCU) - Solar Array - 3B - Drive Voltage,CNT
+S6000002,SPARTAN,Photovolatic Control Unit (PVCU) - Solar Array - 3B - Drive Current,CNT
+S6000003,CDH,Photovolatic Control Unit (PVCU) - Solar Array - 3B Multiplexer/Demultiplexer (MDM) 120 Volt On-Off Status,
+S6000004,SPARTAN,Photovolatic Control Unit (PVCU) - Solar Array - 1B - Drive Voltage,CNT
+S6000005,SPARTAN,Photovolatic Control Unit (PVCU) - Solar Array - 1B - Drive Current,CNT
+S6000006,CDH,Photovolatic Control Unit (PVCU) - Solar Array - 1B Multiplexer/Demultiplexer (MDM) 120 Volt On-Off Status,
+S6000007,SPARTAN,Photovolatic Control Unit (PVCU) - Solar Array - 3B - Beta Gimble Assembly (BGA) Position (degrees),DEG
+S6000008,SPARTAN,Photovolatic Control Unit (PVCU) - Solar Array - 1B - Beta Gimble Assembly (BGA) Position (degrees),DEG
+TIME_000001,,Greenwich Mean Time (GMT),MS
+TIME_000002,,Year,YR
+USLAB000001,ADCO,Control Moment Gyroscope (CMG)-1 On-Line,
+USLAB000002,ADCO,Control Moment Gyroscope (CMG)-2 On-Line,
+USLAB000003,ADCO,Control Moment Gyroscope (CMG)-3 On-Line,
+USLAB000004,ADCO,Control Moment Gyroscope (CMG)-4 On-Line,
+USLAB000005,ADCO,Number of Control Moment Gyroscope (CMG)s Online,ND
+USLAB000006,ADCO,Control Moment Gyroscope (CMG) Control Torque - Roll (N-m),FT-LB
+USLAB000007,ADCO,Control Moment Gyroscope (CMG) Control Torque - Pitch (N-m),FT-LB
+USLAB000008,ADCO,Control Moment Gyroscope (CMG) Control Torque - Yaw (N-m),FT-LB
+USLAB000009,ADCO,Active Control Moment Gyroscope (CMG) Momentum (Nms),FT-LB-S
+USLAB000010,ADCO/VVO,Control Moment Gyroscope (CMG) Momentum Percentage (%),PCT
+USLAB000011,ADCO,Desaturation Request (Enabled/Inhibited),
+USLAB000012,ADCO/VVO,"US Guidance, Navigation and Control (GNC) Mode",
+USLAB000013,ADCO,US Attitude Source,
+USLAB000014,ADCO,US Rate Source,
+USLAB000015,ADCO,US State Vector Source,
+USLAB000016,ADCO,Attitude Controller Type,
+USLAB000017,ADCO,Attitude Control Reference Frame,
+USLAB000018,ADCO,US Current Local Vertical Local Horizontal (LVLH) Attitude Quaternion Component 0,ND
+USLAB000019,ADCO,US Current Local Vertical Local Horizontal (LVLH) Attitude Quaternion Component 1,ND
+USLAB000020,ADCO,US Current Local Vertical Local Horizontal (LVLH) Attitude Quaternion Component 2,ND
+USLAB000021,ADCO,US Current Local Vertical Local Horizontal (LVLH) Attitude Quaternion Component 3,ND
+USLAB000022,ADCO,US Attitude Roll Error (deg),RAD
+USLAB000023,ADCO,US Attitude Pitch Error (deg),RAD
+USLAB000024,ADCO,US Attitude Yaw Error (deg),RAD
+USLAB000025,ADCO,US Inertial Attitude Rate X (deg/s),RAD/S
+USLAB000026,ADCO,US Inertial Attitude Rate Y (deg/s),RAD/S
+USLAB000027,ADCO,US Inertial Attitude Rate Z (deg/s),RAD/S
+USLAB000028,ADCO,US Commanded Attitude Quaternion Component 0,ND
+USLAB000029,ADCO,US Commanded Attitude Quaternion Component 1,ND
+USLAB000030,ADCO,US Commanded Attitude Quaternion Component 2,ND
+USLAB000031,ADCO,US Commanded Attitude Quaternion Component 3,ND
+USLAB000032,ADCO/TOPO,"US Guidance, Navigation and Control (GNC) J2000 Propagated State Vector - X (km)",FT
+USLAB000033,ADCO/TOPO,"US Guidance, Navigation and Control (GNC) J2000 Propagated State Vector - Y (km)",FT
+USLAB000034,ADCO/TOPO,"US Guidance, Navigation and Control (GNC) J2000 Propagated State Vector - Z (km)",FT
+USLAB000035,ADCO/TOPO,"US Guidance, Navigation and Control (GNC) J2000 Propagated State Vector - X (m/s)",FT/S
+USLAB000036,ADCO/TOPO,"US Guidance, Navigation and Control (GNC) J2000 Propagated State Vector - Y (m/s)",FT/S
+USLAB000037,ADCO/TOPO,"US Guidance, Navigation and Control (GNC) J2000 Propagated State Vector - Z (m/s)",FT/S
+USLAB000038,ADCO,Active Control Moment Gyroscope (CMG) Momentum Capacity (Nms),FT-LB-S
+USLAB000039,ADCO,ISS Total Mass (kg),KG
+USLAB000040,ADCO,Solar Beta Angle (degrees),DEG
+USLAB000041,ADCO,Loss of CMG Attitude Control (LOAC) Caution Message In Alarm,
+USLAB000042,ADCO,Loss of ISS Attitude Control (LOAC) Caution Message In Alarm,
+USLAB000043,ADCO,Global Positioning System (GPS-1) Ops Status,
+USLAB000044,ADCO,Global Positioning System (GPS-2) Ops Status,
+USLAB000045,ADCO,Spin Motor Spin Bearing Temperature - Control Moment Gyroscope (CMG) 1 (deg C),DEGF
+USLAB000046,ADCO,Spin Motor Spin Bearing Temperature - Control Moment Gyroscope (CMG) 2 (deg C),DEGF
+USLAB000047,ADCO,Spin Motor Spin Bearing Temperature - Control Moment Gyroscope (CMG) 3 (deg C),DEGF
+USLAB000048,ADCO,Spin Motor Spin Bearing Temperature - Control Moment Gyroscope (CMG) 4 (deg C),DEGF
+USLAB000049,ADCO,Hall Resolver Spin Bearing Temperature - Control Moment Gyroscope (CMG) 1 (deg C),DEGF
+USLAB000050,ADCO,Hall Resolver Spin Bearing Temperature - Control Moment Gyroscope (CMG) 2 (deg C),DEGF
+USLAB000051,ADCO,Hall Resolver Spin Bearing Temperature - Control Moment Gyroscope (CMG) 3 (deg C),DEGF
+USLAB000052,ADCO,Hall Resolver Spin Bearing Temperature - Control Moment Gyroscope (CMG) 4 (deg C),DEGF
+USLAB000053,ETHOS,Lab ppO2,PSIA
+USLAB000054,ETHOS,Lab ppN2,PSIA
+USLAB000055,ETHOS,Lab ppCO2,PSIA
+USLAB000056,ETHOS,"Coolant water quantity, LT (Lab)",CNT
+USLAB000057,ETHOS,"Coolant water quantity, MT (Lab)",CNT
+USLAB000058,ETHOS,Cabin pressure,PSI
+USLAB000059,ETHOS,Cabin temperature,CNT
+USLAB000060,ETHOS,Avionics Cooling Fluid Temp (Lab),CNT
+USLAB000061,ETHOS,Air Cooling Fluid Temp (Lab),CNT
+USLAB000062,ETHOS,Vacuum Resource System Valve Position,CNT
+USLAB000063,ETHOS,Vacuum Exhaust System Valve Position,CNT
+USLAB000064,ETHOS,Lab Port Air Conditioner State,
+USLAB000065,ETHOS,Lab Starboard Air Conditioner State,
+USLAB000066,CDH,Command and Control (C&C) Multiplexer/Demultiplexer (MDM) 1 on-off status,
+USLAB000067,CDH,Command and Control (C&C) Multiplexer/Demultiplexer (MDM) 2 on-off status,
+USLAB000068,CDH,Command and Control (C&C) Multiplexer/Demultiplexer (MDM) 3 on-off status,
+USLAB000069,CDH,Internal Control Zone Multiplexer/Demultiplexer (MDM) 1 on-off status,
+USLAB000070,CDH,Internal Control Zone Multiplexer/Demultiplexer (MDM) 2 on-off status,
+USLAB000071,CDH,Payload (PL) Multiplexer/Demultiplexer (MDM) 1 on-off status,
+USLAB000072,CDH,Payload (PL) Multiplexer/Demultiplexer (MDM) 2 on-off status,
+USLAB000073,CDH,"Guidance, Navigation and Control (GNC) Multiplexer/Demultiplexer 1 on-off status",
+USLAB000074,CDH,"Guidance, Navigation and Control (GNC) Multiplexer/Demultiplexer 2 on-off status",
+USLAB000075,CDH,Power Mangement Controller Unit (PMCU) 1 Multiplexer/Demultiplexer 1 on-off status,
+USLAB000076,CDH,Power Mangement Controller Unit (PMCU) 2 Multiplexer/Demultiplexer 1 on-off status,
+USLAB000077,CDH,US Lab Multiplexer/Demultiplexer (MDM) 1 on-off status,
+USLAB000078,CDH,US Lab Multiplexer/Demultiplexer (MDM) 2 on-off status,
+USLAB000079,CDH,US Lab Multiplexer/Demultiplexer (MDM) 3 on-off status,
+USLAB000080,CDH,Permanent Multipurpose Module - System Power voltage status,
+USLAB000081,VVO,Attitude Maneuver In Progress status,
+USLAB000082,ODIN,Standard Command Counter - Count of standard commands received by the ISS Command and Control Computer,INTEGR
+USLAB000083,ODIN,Data Load Command Counter - Count of data load commands received by the ISS Command and Control Computer,INTEGR
+USLAB000084,ODIN,ISS Command and Control Multiplexer/Demultiplexer Onboard Time (course),S
+USLAB000085,ODIN,ISS Command and Control Multiplexer/Demultiplexer Onboard Time (fine),S
+USLAB000086,ODIN/VVO,ISS Station Mode,
+USLAB000087,ODIN,# Laptops active and connected to the Primary Command and Control (C&C) Multiplexer/Demultiplexer (MDM),INTEGR
+USLAB000088,CATO,Ku-Band Video Downlink Channel 1 Activity,
+USLAB000089,CATO,Ku-Band Video Downlink Channel 2 Activity,
+USLAB000090,CATO,Ku-Band Video Downlink Channel 3 Activity,
+USLAB000091,CATO,Ku-Band Video Downlink Channel 4 Activity,
+USLAB000092,CATO,Active String of S-Band,INTEGR
+USLAB000093,CATO,Internal Audio Controller (IAC) - IAC-1 Active/Backup Indication,
+USLAB000094,CATO,Internal Audio Controller (IAC) - IAC-2 Active/Backup Indication,
+USLAB000095,CATO,Video Source Routed to Downlink 1,INTEGR
+USLAB000096,CATO,Video Source Routed to Downlink 2,INTEGR
+USLAB000097,CATO,Video Source Routed to Downlink 3,INTEGR
+USLAB000098,CATO,Video Source Routed to Downlink 4,INTEGR
+USLAB000099,CATO,Space-To-Space Radio (UHF) 1 Power,
+USLAB000100,CATO,Space-To-Space Radio (UHF) 2 Power,
+USLAB000101,CATO,Space-To-Space Radio Frame Sync Lock,
+USLAB000102,TOPO,State vector time tag,S
+Z1000001,ADCO,Control Moment Gyroscope (CMG)-1 Vibration (g),G
+Z1000002,ADCO,Control Moment Gyroscope (CMG)-2 Vibration (g),G
+Z1000003,ADCO,Control Moment Gyroscope (CMG)-3 Vibration (g),G
+Z1000004,ADCO,Control Moment Gyroscope (CMG)-4 Vibration (g),G
+Z1000005,ADCO,Control Moment Gyroscope (CMG)-1 Spin Motor Current (amps),AMP
+Z1000006,ADCO,Control Moment Gyroscope (CMG)-2 Spin Motor Current (amps),AMP
+Z1000007,ADCO,Control Moment Gyroscope (CMG)-3 Spin Motor Current (amps),AMP
+Z1000008,ADCO,Control Moment Gyroscope (CMG)-4 Spin Motor Current (amps),AMP
+Z1000009,ADCO,Control Moment Gyroscope (CMG) 1 Wheel Speed (rpm),RPM
+Z1000010,ADCO,Control Moment Gyroscope (CMG) 2 Wheel Speed (rpm),RPM
+Z1000011,ADCO,Control Moment Gyroscope (CMG) 3 Wheel Speed (rpm),RPM
+Z1000012,ADCO,Control Moment Gyroscope (CMG) 4 Wheel Speed (rpm),RPM
+Z1000013,CATO,Ku-Band Transmit,
+Z1000014,CATO,Ku-Band SGANT Elevation Position,DEG
+Z1000015,CATO,Ku-Band SGANT Cross-Elevation Position,
+CSAMT000001,CSA,MSS MT Position Float,cm
+CSAMT000001,CSA,"MSS MT Utility Port ID (which Worksite MT is connected to, WS1 though WS8)",
+CSASSRMS001,CSA,MSS EDCD SSRMS Base Location,
+CSASSRMS002,CSA,MSS EDCD SSRMS Base Location,
+CSASSRMS003,CSA,MSS EDCD SSRMS Operating Base (Which LEE is Base),
+CSASSRMS004,CSA,SSRMS SR Measured Joint Position,DEG
+CSASSRMS005,CSA,SSRMS SY Measured Joint Position,DEG
+CSASSRMS006,CSA,SSRMS SP Measured Joint Position,DEG
+CSASSRMS007,CSA,SSRMS EP Measured Joint Position,DEG
+CSASSRMS008,CSA,SSRMS WP Measured Joint Position,DEG
+CSASSRMS009,CSA,SSRMS WY Measured Joint Position,DEG
+CSASSRMS010,CSA,SSRMS WR Measured Joint Position,DEG
+CSASSRMS011,CSA,MSS OCS Payload Status SSRMS Tip LEE,
+CSASPDM0001,CSA,MSS OCS Base Location SPDM,
+CSASPDM0002,CSA,MSS OCS Base Location SPDM,
+CSASPDM0003,CSA,MSS OCS SPDM 1 SR Measured Joint Position,DEG
+CSASPDM0004,CSA,MSS OCS SPDM 1 SY Measured Joint Position,DEG
+CSASPDM0005,CSA,MSS OCS SPDM 1 SP Measured Joint Position,DEG
+CSASPDM0006,CSA,MSS OCS SPDM 1 EP Measured Joint Position,DEG
+CSASPDM0007,CSA,MSS OCS SPDM 1 WP Measured Joint Position,DEG
+CSASPDM0008,CSA,MSS OCS SPDM 1 WY Measured Joint Position,DEG
+CSASPDM0009,CSA,MSS OCS SPDM 1 WR Measured Joint Position,DEG
+CSASPDM0010,CSA,MSS Payload Status OCS SPDM Arm 1 OTCM,
+CSASPDM0011,CSA,MSS OCS SPDM 2 SR Measured Joint Position,DEG
+CSASPDM0012,CSA,MSS OCS SPDM 2 SY Measured Joint Position,DEG
+CSASPDM0013,CSA,MSS OCS SPDM 2 SP Measured Joint Position,DEG
+CSASPDM0014,CSA,MSS OCS SPDM 2 EP Measured Joint Position,DEG
+CSASPDM0015,CSA,MSS OCS SPDM 2 WP Measured Joint Position,DEG
+CSASPDM0016,CSA,MSS OCS SPDM 2 WY Measured Joint Position,DEG
+CSASPDM0017,CSA,MSS OCS SPDM 2 WR Measured Joint Position,DEG
+CSASPDM0018,CSA,MSS Payload Status OCS SPDM Arm 2 OTCM?,
+CSASPDM0019,CSA,MSS Payload Status OCS SPDM Arm 2 OTCM,
+CSASPDM0020,CSA,MSS OCS SPDM Body Roll Joint Position,DEG
+CSASPDM0021,CSA,MSS Payload Status OCS SPDM Body?,
+CSASPDM0022,CSA,MSS Payload Status OCS SPDM Body,
+CSAMBS00001,CSA,MSS OCS Payload Status MBS MCAS?,
+CSAMBS00002,CSA,MSS OCS Payload Status MBS MCAS,
+CSAMBA00003,CSA,MSS OCS Payload Status MBS POA?,
+CSAMBA00004,CSA,MSS OCS Payload Status MBS POA,

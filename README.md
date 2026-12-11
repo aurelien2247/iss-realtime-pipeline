@@ -23,10 +23,8 @@ Projet réalisé dans le cadre de l'ue *Big Data* (IMT Atlantique, 3A), réalis�
 
 Le projet collecte en continu la télémétrie publique de l'ISS (position, attitude, panneaux solaires, environnement cabine, réservoirs…) diffusée en push par Lightstreamer, l'envoie dans Kafka, puis la traite avec Flink en batch et en streaming. Les données sont stockées dans un data lake S3 (Garage) en Parquet, et les résultats du streaming alimentent un dashboard temps réel.
 
-- `docker-compose.yml` : la stack complète (Kafka, Flink, Garage, Jupyter, collecteur, dashboard)
+- `docker-compose.yml` : la stack (Kafka, Flink, Garage, Jupyter, collecteur)
 - `producer/` : le collecteur qui s'abonne au flux ISS et envoie chaque mesure dans Kafka
-- `notebooks/` : les requêtes Flink (batch, streaming, SQL, Table API), avec les besoins en commentaire
-- `dashboard/` : le dashboard temps réel
 - `data/telemetry_dictionary.csv` : la description des capteurs ISS (identifiant, catégorie, unité)
 
 ## Lancer le projet
@@ -34,16 +32,17 @@ Le projet collecte en continu la télémétrie publique de l'ISS (position, atti
 ```bash
 git clone https://github.com/aurelien2247/iss-realtime-pipeline.git
 cd iss-realtime-pipeline
-docker compose up -d
+docker compose up -d --build
 ```
 
-Le collecteur démarre tout seul et remplit Kafka. Ensuite :
+Le collecteur démarre tout seul et remplit Kafka. Une fois la stack lancée, les interfaces sont accessibles ici :
 
-- Jupyter : http://localhost:8888, ouvrir les notebooks dans l'ordre
-- Flink : http://localhost:8081
-- Kafka UI : http://localhost:8082
-- Garage UI : http://localhost:8080
-- Dashboard : http://localhost:8501
+<p align="center">
+  <a href="http://localhost:8888"><img src="https://img.shields.io/badge/Jupyter-localhost:8888-F37626?logo=jupyter&logoColor=white&style=for-the-badge" alt="Jupyter"></a>
+  <a href="http://localhost:8081"><img src="https://img.shields.io/badge/Flink-localhost:8081-E6526F?logo=apacheflink&logoColor=white&style=for-the-badge" alt="Flink"></a>
+  <a href="http://localhost:8082"><img src="https://img.shields.io/badge/Kafka_UI-localhost:8082-231F20?logo=apachekafka&logoColor=white&style=for-the-badge" alt="Kafka UI"></a>
+  <a href="http://localhost:8080"><img src="https://img.shields.io/badge/Garage_S3-localhost:8080-4B8BBE?style=for-the-badge" alt="Garage UI"></a>
+</p>
 
 Pour tout arrêter :
 
