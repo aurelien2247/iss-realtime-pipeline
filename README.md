@@ -44,8 +44,29 @@ Le collecteur démarre tout seul et remplit Kafka. Une fois la stack lancée, le
   <a href="http://localhost:8080"><img src="https://img.shields.io/badge/Garage_S3-localhost:8080-4B8BBE?style=for-the-badge" alt="Garage UI"></a>
 </p>
 
-Pour tout arrêter :
+Pour tout arrêter (les données de Kafka et de Garage sont conservées) :
 
 ```bash
 docker compose down
 ```
+
+## Partager les données
+
+Chacun a son propre Kafka, qui ne contient que ce que son collecteur a reçu pendant que son PC était allumé. Pour que tout le groupe travaille sur les mêmes données, on les exporte en fichiers et on les publie dans les [Releases](https://github.com/aurelien2247/iss-realtime-pipeline/releases) du dépôt (trop gros pour git).
+
+Exporter le topic `iss-telemetry` (un fichier par jour dans `data/export/`) puis publier :
+
+```bash
+docker compose exec notebook python /home/jovyan/scripts/export_kafka.py
+gh release create data-2026-12-13 data/export/*.jsonl.gz --title "Données ISS au 13/12/2026"
+```
+
+Récupérer les fichiers d'une release et les rejouer dans son Kafka :
+
+```bash
+gh release download data-2026-12-13 --dir data/export
+docker compose stop iss-producer   # facultatif : pour n'avoir que les données des fichiers
+docker compose exec notebook python /home/jovyan/scripts/replay_kafka.py
+```
+
+Sans `gh`, les fichiers se téléchargent aussi depuis la page Releases, à mettre dans `data/export/`.
