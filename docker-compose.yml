@@ -14,8 +14,9 @@ services:
       FLINK_PLUGINS_DIR: /opt/flink/plugins
     volumes:
       - ./notebooks:/home/jovyan/work
-      - ./data:/home/jovyan/data:ro
+      - ./data:/home/jovyan/data
       - ./producer:/home/jovyan/producer:ro
+      - ./scripts:/home/jovyan/scripts:ro
     command: start-notebook.py --NotebookApp.token='' --ServerApp.root_dir=/home/jovyan/work
 
   jobmanager:
